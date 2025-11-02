@@ -1,0 +1,2 @@
+Welcome to the pinnacle-labs wiki!
+An android app which will allows you to translate Hindi to English and English to Hindi with cool UI. It also supports voice input frature. It also supports real time audio translation.It also has some cutom animations
